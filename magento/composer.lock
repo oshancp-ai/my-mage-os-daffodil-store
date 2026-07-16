@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "a72f83974007ce1582b9e1516d005597",
+    "content-hash": "fdfca8c588babd342c498d439d16fff2",
     "packages": [
         {
             "name": "2tvenom/cborencode",
@@ -26826,16 +26826,16 @@
         },
         {
             "name": "webonyx/graphql-php",
-            "version": "v15.33.0",
+            "version": "v15.34.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/webonyx/graphql-php.git",
-                "reference": "b45921716927250f9adeeb93539639f9d8ca9fee"
+                "reference": "c72fd0f82e7b992aaf35516ebf860a4729be206f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/webonyx/graphql-php/zipball/b45921716927250f9adeeb93539639f9d8ca9fee",
-                "reference": "b45921716927250f9adeeb93539639f9d8ca9fee",
+                "url": "https://api.github.com/repos/webonyx/graphql-php/zipball/c72fd0f82e7b992aaf35516ebf860a4729be206f",
+                "reference": "c72fd0f82e7b992aaf35516ebf860a4729be206f",
                 "shasum": ""
             },
             "require": {
@@ -26848,13 +26848,13 @@
                 "amphp/http-server": "^2.1 || ^3",
                 "dms/phpunit-arraysubset-asserts": "dev-master",
                 "ergebnis/composer-normalize": "^2.28",
-                "friendsofphp/php-cs-fixer": "3.95.7",
+                "friendsofphp/php-cs-fixer": "3.95.11",
                 "mll-lab/php-cs-fixer-config": "5.13.0",
                 "nyholm/psr7": "^1.5",
                 "phpbench/phpbench": "^1.2",
                 "phpstan/extension-installer": "^1.1",
-                "phpstan/phpstan": "2.2.2",
-                "phpstan/phpstan-phpunit": "2.0.16",
+                "phpstan/phpstan": "2.2.5",
+                "phpstan/phpstan-phpunit": "2.0.18",
                 "phpstan/phpstan-strict-rules": "2.0.11",
                 "phpunit/phpunit": "^9.5 || ^10.5.21 || ^11",
                 "psr/http-message": "^1 || ^2",
@@ -26890,7 +26890,7 @@
             ],
             "support": {
                 "issues": "https://github.com/webonyx/graphql-php/issues",
-                "source": "https://github.com/webonyx/graphql-php/tree/v15.33.0"
+                "source": "https://github.com/webonyx/graphql-php/tree/v15.34.0"
             },
             "funding": [
                 {
@@ -26902,7 +26902,7 @@
                     "type": "open_collective"
                 }
             ],
-            "time": "2026-06-14T13:24:11+00:00"
+            "time": "2026-07-05T18:03:26+00:00"
         },
         {
             "name": "wikimedia/less.php",
@@ -28394,16 +28394,16 @@
         },
         {
             "name": "mage-os/magento-coding-standard",
-            "version": "3.0.0",
+            "version": "3.2.0",
             "dist": {
                 "type": "zip",
-                "url": "https://repo.mage-os.org/packages/mage-os/magento-coding-standard-3.0.0.zip",
-                "shasum": "6456389d671b74460feb54468c1857360e10b56b"
+                "url": "https://repo.mage-os.org/packages/mage-os/magento-coding-standard-3.2.0.zip",
+                "shasum": "c0c73615d8b3c42ff941cd878f8b690c076f8996"
             },
             "require": {
                 "ext-dom": "*",
                 "ext-simplexml": "*",
-                "mage-os/php-compatibility-fork": "3.0.0",
+                "mage-os/php-compatibility-fork": "3.2.0",
                 "php": "~8.1.0 || ~8.2.0 || ~8.3.0 || ~8.4.0 || ~8.5.0",
                 "phpcsstandards/phpcsutils": "^1.2.2",
                 "rector/rector": "^1.2.4 || ^2.0.0",
@@ -28544,11 +28544,11 @@
         },
         {
             "name": "mage-os/php-compatibility-fork",
-            "version": "3.0.0",
+            "version": "3.2.0",
             "dist": {
                 "type": "zip",
-                "url": "https://repo.mage-os.org/packages/mage-os/php-compatibility-fork-3.0.0.zip",
-                "shasum": "1e70b5754f1040a22fb2dac254653fdafba41c73"
+                "url": "https://repo.mage-os.org/packages/mage-os/php-compatibility-fork-3.2.0.zip",
+                "shasum": "e4f819765329706ce9e99b4775f389113f601380"
             },
             "require": {
                 "php": ">=5.4",
